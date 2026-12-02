@@ -1,0 +1,16 @@
+month,folder,files,bytes,release_asset,archived_utc
+2026-11,accounts,11,1126265,archive-2026-11/accounts-2026-11.tar.gz,2026-12-02 04:30
+2026-11,big_trades,298,1038920,archive-2026-11/big_trades-2026-11.tar.gz,2026-12-02 04:30
+2026-11,bybit_liq,34,366077,archive-2026-11/bybit_liq-2026-11.tar.gz,2026-12-02 04:30
+2026-11,changes,387,22403497,archive-2026-11/changes-2026-11.tar.gz,2026-12-02 04:30
+2026-11,collector/deribit,822,17694308,archive-2026-11/collector-deribit-2026-11.tar.gz,2026-12-02 04:30
+2026-11,feed,35,12814204,archive-2026-11/feed-2026-11.tar.gz,2026-12-02 04:30
+2026-11,feed_recent,298,4018712,archive-2026-11/feed_recent-2026-11.tar.gz,2026-12-02 04:30
+2026-11,fills,281,416336,archive-2026-11/fills-2026-11.tar.gz,2026-12-02 04:30
+2026-11,flows_1m,5,808535,archive-2026-11/flows_1m-2026-11.tar.gz,2026-12-02 04:30
+2026-11,levels,9,1394549,archive-2026-11/levels-2026-11.tar.gz,2026-12-02 04:30
+2026-11,levels_core,9,300506,archive-2026-11/levels_core-2026-11.tar.gz,2026-12-02 04:30
+2026-11,market_1m,5,1023721,archive-2026-11/market_1m-2026-11.tar.gz,2026-12-02 04:30
+2026-11,orders,390,568258,archive-2026-11/orders-2026-11.tar.gz,2026-12-02 04:30
+2026-11,positions,414,60152548,archive-2026-11/positions-2026-11.tar.gz,2026-12-02 04:30
+2026-11,walls,228,624670,archive-2026-11/walls-2026-11.tar.gz,2026-12-02 04:30
