@@ -67,6 +67,7 @@ def announcements():
         if not cat: continue
         for a in c.get('articles', []):
             t = int(a['releaseDate']); code = a.get('code', '')
+            if t < P.now_ms() - 30 * 86400_000: continue      # only recent posts (old ones would come back after the cloud archives a month)
             rows.append((t + zlib.crc32(code.encode()) % 1000, [cat, seen, ' '.join(a['title'].split()), code]))
     have = _have('binance_announcements', sorted({P.iso(t)[:7] for t, _ in rows}))
     new = [r for r in rows if r[0] not in have]
