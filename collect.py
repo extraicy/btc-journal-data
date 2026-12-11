@@ -117,6 +117,7 @@ def run(coins=COINS, snapshot=True):
         jobs += [lambda c=c: binance_30d(c), lambda c=c: [hl_candles(c)]]
     jobs += [etf_flows, lambda: etf_flows('eth')]
     jobs.append(lambda: __import__('news').run())   # 11 Dec 2026: crypto headlines (6 RSS feeds, raw) + Fear & Greed (owner's go)
+    jobs.append(lambda: __import__('market_extra').run())   # 11 Dec 2026: order-book depth + Binance announcements + Polymarket odds (owner's go)
     for j in jobs:
         try:
             lines += j()
