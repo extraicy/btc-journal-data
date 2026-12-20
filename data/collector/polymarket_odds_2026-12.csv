@@ -352,3 +352,89 @@ time_ms,time_utc,tag,event,question,yes_price,volume_24h_usd,liquidity_usd,end_d
 1797631321089,2026-12-18 22:02,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be 0% on December 31, 2027?",0.0515,0,14098,2027-12-31
 1797631321090,2026-12-18 22:02,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be >50% on December 31, 2027?",0.041,0,8895,2027-12-31
 1797631321091,2026-12-18 22:02,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be Other on December 31, 2027?",0.022,0,5788,2027-12-31
+1797793318000,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin dip to $20,000 by December 31, 2026?",0.0025,128316,229487,2027-01-01
+1797793318001,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin dip to $35,000 by December 31, 2026?",0.0585,86090,159262,2027-01-01
+1797793318002,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin reach $75,000 by December 31, 2026?",0.0065,63875,114130,2027-01-01
+1797793318003,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin dip to $40,000 by December 31, 2026?",0.2075,47837,100170,2027-01-01
+1797793318004,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin dip to $25,000 by December 31, 2026?",0.0075,37595,122882,2027-01-01
+1797793318005,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin reach $90,000 by December 31, 2026?",0.0025,30463,237402,2027-01-01
+1797793318006,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-december-14-20-2026,"Will Bitcoin reach $50,000 December 14-20?",0.028,91130,40525,2026-12-21
+1797793318007,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-december-14-20-2026,"Will Bitcoin dip to $42,000 December 14-20?",0.005,89428,53409,2026-12-21
+1797793318008,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-december-14-20-2026,"Will Bitcoin reach $48,000 December 14-20?",0.315,74672,35215,2026-12-21
+1797793318009,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-december-14-20-2026,"Will Bitcoin dip to $44,000 December 14-20?",0.031,73655,33342,2026-12-21
+1797793318010,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-december-14-20-2026,"Will Bitcoin dip to $46,000 December 14-20?",1,44702,0,2026-12-21
+1797793318011,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-december-14-20-2026,"Will Bitcoin reach $52,000 December 14-20?",0.0055,29082,33524,2026-12-21
+1797793318012,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-on-december-20-2026,"Will Bitcoin dip to $43,000 on December 20?",0.0105,66781,32384,2026-12-21
+1797793318013,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-on-december-20-2026,"Will Bitcoin dip to $46,000 on December 20?",1,47731,0,2026-12-21
+1797793318014,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-on-december-20-2026,"Will Bitcoin reach $50,000 on December 20?",0.0305,46595,29587,2026-12-21
+1797793318015,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-on-december-20-2026,"Will Bitcoin dip to $44,000 on December 20?",0.031,38429,32803,2026-12-21
+1797793318016,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-on-december-20-2026,"Will Bitcoin reach $48,000 on December 20?",0.315,25234,36062,2026-12-21
+1797793318017,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-on-december-20-2026,"Will Bitcoin dip to $42,000 on December 20?",0.006,23378,30879,2026-12-21
+1797793318018,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin reach $47,500 in December?",0.894,69141,70517,2027-01-01
+1797793318019,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin dip to $42,500 in December?",0.394,35078,73757,2027-01-01
+1797793318020,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin dip to $45,000 in December?",0.715,33323,59868,2027-01-01
+1797793318021,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin reach $50,000 in December?",0.555,24177,70446,2027-01-01
+1797793318022,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin reach $55,000 in December?",0.175,17285,87252,2027-01-01
+1797793318023,2026-12-20 19:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin reach $57,500 in December?",0.105,17248,83282,2027-01-01
+1797793318024,2026-12-20 19:01,crypto,will-satoshi-move-any-bitcoin-in-2026,Will Satoshi move any Bitcoin in 2026?,0.013,103852,244346,2027-01-01
+1797793318025,2026-12-20 19:01,crypto,will-satoshi-move-any-bitcoin-in-2026,"Will Satoshi move any Bitcoin by June 30, 2027?",0.17,61006,50811,2027-07-01
+1797793318026,2026-12-20 19:01,crypto,will-satoshi-move-any-bitcoin-in-2026,"Will Satoshi move any Bitcoin by December 31, 2027?",0.18,32694,47466,2028-01-01
+1797793318027,2026-12-20 19:01,crypto,bitcoin-above-on-december-21-2026,"Will the price of Bitcoin be above $48,000 on December 21?",0.275,24541,30339,2026-12-21
+1797793318028,2026-12-20 19:01,crypto,bitcoin-above-on-december-21-2026,"Will the price of Bitcoin be above $44,000 on December 21?",0.935,22616,31016,2026-12-21
+1797793318029,2026-12-20 19:01,crypto,bitcoin-above-on-december-21-2026,"Will the price of Bitcoin be above $56,000 on December 21?",0.001,22136,43883,2026-12-21
+1797793318030,2026-12-20 19:01,crypto,bitcoin-above-on-december-21-2026,"Will the price of Bitcoin be above $46,000 on December 21?",0.675,19708,30799,2026-12-21
+1797793318031,2026-12-20 19:01,crypto,bitcoin-above-on-december-21-2026,"Will the price of Bitcoin be above $52,000 on December 21?",0.0165,18326,32283,2026-12-21
+1797793318032,2026-12-20 19:01,crypto,bitcoin-above-on-december-21-2026,"Will the price of Bitcoin be above $54,000 on December 21?",0.0025,16972,31890,2026-12-21
+1797793318033,2026-12-20 19:01,crypto,what-price-will-ethereum-hit-december-14-20-2026,"Will Ethereum reach $1,600 December 14-20?",0.299,23409,23842,2026-12-21
+1797793318034,2026-12-20 19:01,crypto,what-price-will-ethereum-hit-december-14-20-2026,"Will Ethereum dip to $1,400 December 14-20?",0.0155,21196,27359,2026-12-21
+1797793318035,2026-12-20 19:01,crypto,what-price-will-ethereum-hit-december-14-20-2026,"Will Ethereum dip to $1,500 December 14-20?",0.265,15510,22017,2026-12-21
+1797793318036,2026-12-20 19:01,crypto,what-price-will-ethereum-hit-december-14-20-2026,"Will Ethereum reach $1,700 December 14-20?",0.02,11784,25792,2026-12-21
+1797793318037,2026-12-20 19:01,crypto,what-price-will-ethereum-hit-december-14-20-2026,"Will Ethereum dip to $1,300 December 14-20?",0.0045,4063,32108,2026-12-21
+1797793318038,2026-12-20 19:01,crypto,what-price-will-ethereum-hit-december-14-20-2026,"Will Ethereum reach $1,900 December 14-20?",0.0055,3259,21196,2026-12-21
+1797793318039,2026-12-20 19:01,crypto,will-variational-launch-a-token-in-2025,"Will Variational launch a token by December 31, 2026?",0.3755,78154,23005,2027-01-01
+1797793318040,2026-12-20 19:01,crypto,will-variational-launch-a-token-in-2025,Will Variational launch a token in 2025?,0,0,0,2026-01-01
+1797793318041,2026-12-20 19:01,crypto,will-variational-launch-a-token-in-2025,"Will Variational launch a token by November 30, 2026?",0,0,0,2026-12-01
+1797793318042,2026-12-20 19:01,crypto,will-variational-launch-a-token-in-2025,"Will Variational launch a token by October 31, 2026?",0,0,0,2026-11-01
+1797793318043,2026-12-20 19:01,crypto,will-variational-launch-a-token-in-2025,"Will Variational launch a token by September 30, 2026?",0,0,0,2026-10-01
+1797793318044,2026-12-20 19:01,crypto,will-variational-launch-a-token-in-2025,"Will Variational launch a token by June 30, 2026?",0,0,0,2026-10-01
+1797793318045,2026-12-20 19:01,economy,fed-decision-in-january-20260729233815502,Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?,0.0045,102706,519754,2027-01-28
+1797793318046,2026-12-20 19:01,economy,fed-decision-in-january-20260729233815502,Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,0.845,55099,1177205,2027-01-28
+1797793318047,2026-12-20 19:01,economy,fed-decision-in-january-20260729233815502,Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?,0.011,41512,236440,2027-01-28
+1797793318048,2026-12-20 19:01,economy,fed-decision-in-january-20260729233815502,Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?,0.0055,30206,312847,2027-01-28
+1797793318049,2026-12-20 19:01,economy,fed-decision-in-january-20260729233815502,Will there be no change in Fed interest rates after the January 2027 meeting?,0.145,27352,1110604,2027-01-28
+1797793318050,2026-12-20 19:01,economy,strait-of-hormuz-traffic-returns-to-normal-by-december-31,Strait of Hormuz traffic returns to normal by December 31?,0.0035,115421,321470,2027-01-01
+1797793318051,2026-12-20 19:01,economy,strait-of-hormuz-traffic-returns-to-normal-by-december-31,Strait of Hormuz traffic returns to normal by December 15?,0.5,0,0,2026-12-16
+1797793318052,2026-12-20 19:01,economy,strait-of-hormuz-traffic-returns-to-normal-byptptpt,"Strait of Hormuz traffic returns to normal by December 31, 2027?",0.295,20150,76562,2028-01-01
+1797793318053,2026-12-20 19:01,economy,strait-of-hormuz-traffic-returns-to-normal-byptptpt,"Strait of Hormuz traffic returns to normal by March 31, 2027?",0.065,1355,54804,2027-04-01
+1797793318054,2026-12-20 19:01,economy,strait-of-hormuz-traffic-returns-to-normal-byptptpt,"Strait of Hormuz traffic returns to normal by June 30, 2027?",0.155,1105,58612,2027-07-01
+1797793318055,2026-12-20 19:01,economy,strait-of-hormuz-traffic-returns-to-normal-byptptpt,"Strait of Hormuz traffic returns to normal by January 31, 2027?",0.0205,1051,91493,2027-02-01
+1797793318056,2026-12-20 19:01,economy,ship-traffic-through-the-strait-of-hormuz-week-of-december-14,Will 22+ ships transit the Strait of Hormuz week of December 14?,0.47,10156,747,2026-12-21
+1797793318057,2026-12-20 19:01,economy,ship-traffic-through-the-strait-of-hormuz-week-of-december-14,Will 18+ ships transit the Strait of Hormuz week of December 14?,0.91,2950,6336,2026-12-21
+1797793318058,2026-12-20 19:01,economy,ship-traffic-through-the-strait-of-hormuz-week-of-december-14,Will 24+ ships transit the Strait of Hormuz week of December 14?,0.475,1079,782,2026-12-21
+1797793318059,2026-12-20 19:01,economy,ship-traffic-through-the-strait-of-hormuz-week-of-december-14,Will 14+ ships transit the Strait of Hormuz week of December 14?,0.9805,1031,2176,2026-12-21
+1797793318060,2026-12-20 19:01,economy,ship-traffic-through-the-strait-of-hormuz-week-of-december-14,Will 20+ ships transit the Strait of Hormuz week of December 14?,0.805,267,183,2026-12-21
+1797793318061,2026-12-20 19:01,economy,ship-traffic-through-the-strait-of-hormuz-week-of-december-14,Will 16+ ships transit the Strait of Hormuz week of December 14?,0.945,51,5546,2026-12-21
+1797793318062,2026-12-20 19:01,economy,largest-company-end-of-december-2026,Will Alphabet be the largest company in the world by market cap on December 31?,0.0015,2603,111944,2027-01-01
+1797793318063,2026-12-20 19:01,economy,largest-company-end-of-december-2026,Will Apple be the largest company in the world by market cap on December 31?,0.9895,2592,68431,2027-01-01
+1797793318064,2026-12-20 19:01,economy,largest-company-end-of-december-2026,Will Anthropic be the largest company in the world by market cap on December 31?,0.0005,2000,185462,2027-01-01
+1797793318065,2026-12-20 19:01,economy,largest-company-end-of-december-2026,Will Saudi Aramco be the largest company in the world by market cap on December 31?,0.0005,1031,274689,2027-01-01
+1797793318066,2026-12-20 19:01,economy,largest-company-end-of-december-2026,Will Tesla be the largest company in the world by market cap on December 31?,0.0005,1000,168243,2027-01-01
+1797793318067,2026-12-20 19:01,economy,largest-company-end-of-december-2026,Will Amazon be the largest company in the world by market cap on December 31?,0.0005,1000,249682,2027-01-01
+1797793318068,2026-12-20 19:01,economy,how-many-us-births-in-2026-20261026033533965,Will US births in 2026 be between 3.56 million and 3.59 million?,0.46,6304,6752,2027-05-01
+1797793318069,2026-12-20 19:01,economy,how-many-us-births-in-2026-20261026033533965,Will US births in 2026 be between 3.53 million and 3.56 million?,0.425,3075,9482,2027-05-01
+1797793318070,2026-12-20 19:01,economy,how-many-us-births-in-2026-20261026033533965,Will US births in 2026 be between 3.50 million and 3.53 million?,0.095,198,6907,2027-05-01
+1797793318071,2026-12-20 19:01,economy,how-many-us-births-in-2026-20261026033533965,Will US births in 2026 be between 3.62 million and 3.65 million?,0.0205,171,5524,2027-05-01
+1797793318072,2026-12-20 19:01,economy,how-many-us-births-in-2026-20261026033533965,Will US births in 2026 be less than 3.50 million?,0.0045,171,5667,2027-05-01
+1797793318073,2026-12-20 19:01,economy,how-many-us-births-in-2026-20261026033533965,Will US births in 2026 be at least 3.65 million?,0.004,169,4395,2027-05-01
+1797793318074,2026-12-20 19:01,economy,how-many-fed-rate-cuts-in-2026,Will 4 Fed rate cuts happen in 2026?,0.0005,5000,211974,2027-01-01
+1797793318075,2026-12-20 19:01,economy,how-many-fed-rate-cuts-in-2026,Will 2 Fed rate cuts happen in 2026?,0.001,1142,82062,2027-01-01
+1797793318076,2026-12-20 19:01,economy,how-many-fed-rate-cuts-in-2026,Will 1 Fed rate cut happen in 2026?,0.0015,998,75853,2027-01-01
+1797793318077,2026-12-20 19:01,economy,how-many-fed-rate-cuts-in-2026,Will no Fed rate cuts happen in 2026?,0.9965,604,125764,2027-01-01
+1797793318078,2026-12-20 19:01,economy,how-many-fed-rate-cuts-in-2026,Will 3 Fed rate cuts happen in 2026?,0.0005,26,210651,2027-01-01
+1797793318079,2026-12-20 19:01,economy,how-many-fed-rate-cuts-in-2026,Will 5 Fed rate cuts happen in 2026?,0.0005,0,220877,2027-01-01
+1797793318080,2026-12-20 19:01,economy,what-will-the-median-home-value-in-the-us-be-on-december-31,"Will the median home value in the US be less than $403,000 on December 31?",0.7075,2325,2834,2027-01-11
+1797793318081,2026-12-20 19:01,economy,what-will-the-median-home-value-in-the-us-be-on-december-31,"Will the median home value in the US be between $403,000 and $407,000 on December 31?",0.28,2175,3482,2027-01-11
+1797793318082,2026-12-20 19:01,economy,what-will-the-median-home-value-in-the-us-be-on-december-31,"Will the median home value in the US be between $407,000 and $411,000 on December 31?",0.0105,1205,5266,2027-01-11
+1797793318083,2026-12-20 19:01,economy,what-will-the-median-home-value-in-the-us-be-on-december-31,"Will the median home value in the US be between $415,000 and $419,000 on December 31?",0.0035,631,3967,2027-01-11
+1797793318084,2026-12-20 19:01,economy,what-will-the-median-home-value-in-the-us-be-on-december-31,"Will the median home value in the US be between $411,000 and $415,000 on December 31?",0.0015,547,5133,2027-01-11
+1797793318085,2026-12-20 19:01,economy,what-will-the-median-home-value-in-the-us-be-on-december-31,"Will the median home value in the US be at least $423,000 on December 31?",0.0015,369,3826,2027-01-11
