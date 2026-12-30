@@ -769,3 +769,92 @@ time_ms,time_utc,tag,event,question,yes_price,volume_24h_usd,liquidity_usd,end_d
 1798441315078,2026-12-28 07:01,economy,which-companies-will-the-us-take-a-stake-in-by-december-31-2027,"Will the US federal government take a stake in Anduril Industries, Inc. by December 31, 2027?",0.11,1782,5852,2028-01-01
 1798441315079,2026-12-28 07:01,economy,which-companies-will-the-us-take-a-stake-in-by-december-31-2027,"Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",0.25,566,7611,2028-01-01
 1798441315080,2026-12-28 07:01,economy,which-companies-will-the-us-take-a-stake-in-by-december-31-2027,"Will the US federal government take a stake in OpenAI by December 31, 2027?",0.21,179,3184,2028-01-01
+1798603313000,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin dip to $40,000 by December 31, 2026?",0.0085,214451,155724,2027-01-01
+1798603313001,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin reach $110,000 by December 31, 2026?",0.0005,125054,380638,2027-01-01
+1798603313002,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin reach $100,000 by December 31, 2026?",0.0005,102408,293105,2027-01-01
+1798603313003,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin dip to $35,000 by December 31, 2026?",0.0015,94223,440217,2027-01-01
+1798603313004,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin dip to $25,000 by December 31, 2026?",0.0015,45939,112522,2027-01-01
+1798603313005,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-before-2027,"Will Bitcoin reach $90,000 by December 31, 2026?",0.0005,43899,350610,2027-01-01
+1798603313006,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin dip to $47,500 in December?",0.815,88394,58193,2027-01-01
+1798603313007,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin dip to $45,000 in December?",0.175,85397,69572,2027-01-01
+1798603313008,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin reach $52,500 in December?",0.045,73835,81818,2027-01-01
+1798603313009,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin dip to $42,500 in December?",0.033,60114,100068,2027-01-01
+1798603313010,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin reach $55,000 in December?",0.0125,40864,64359,2027-01-01
+1798603313011,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-in-december-2026,"Will Bitcoin dip to $40,000 in December?",0.015,40583,102948,2027-01-01
+1798603313012,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-on-december-29-2026,"Will Bitcoin reach $50,000 on December 29?",0.0015,66053,33165,2026-12-30
+1798603313013,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-on-december-29-2026,"Will Bitcoin dip to $47,000 on December 29?",0.0185,65872,30749,2026-12-30
+1798603313014,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-on-december-29-2026,"Will Bitcoin dip to $48,000 on December 29?",1,45697,0,2026-12-30
+1798603313015,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-on-december-29-2026,"Will Bitcoin reach $51,000 on December 29?",0.0005,42821,36007,2026-12-30
+1798603313016,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-on-december-29-2026,"Will Bitcoin dip to $46,000 on December 29?",0.0015,38763,39158,2026-12-30
+1798603313017,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-on-december-29-2026,"Will Bitcoin dip to $45,000 on December 29?",0.001,24319,33087,2026-12-30
+1798603313018,2026-12-30 04:01,crypto,will-satoshi-move-any-bitcoin-in-2026,Will Satoshi move any Bitcoin in 2026?,0.0045,167240,189594,2027-01-01
+1798603313019,2026-12-30 04:01,crypto,will-satoshi-move-any-bitcoin-in-2026,"Will Satoshi move any Bitcoin by June 30, 2027?",0.155,79132,117092,2027-07-01
+1798603313020,2026-12-30 04:01,crypto,will-satoshi-move-any-bitcoin-in-2026,"Will Satoshi move any Bitcoin by December 31, 2027?",0.225,6483,70548,2028-01-01
+1798603313021,2026-12-30 04:01,crypto,bitcoin-above-on-december-30-2026,"Will the price of Bitcoin be above $48,000 on December 30?",0.475,38285,38472,2026-12-30
+1798603313022,2026-12-30 04:01,crypto,bitcoin-above-on-december-30-2026,"Will the price of Bitcoin be above $50,000 on December 30?",0.0345,27863,37038,2026-12-30
+1798603313023,2026-12-30 04:01,crypto,bitcoin-above-on-december-30-2026,"Will the price of Bitcoin be above $40,000 on December 30?",0.9995,26948,35143,2026-12-30
+1798603313024,2026-12-30 04:01,crypto,bitcoin-above-on-december-30-2026,"Will the price of Bitcoin be above $46,000 on December 30?",0.9485,24875,51404,2026-12-30
+1798603313025,2026-12-30 04:01,crypto,bitcoin-above-on-december-30-2026,"Will the price of Bitcoin be above $44,000 on December 30?",0.99,24549,51135,2026-12-30
+1798603313026,2026-12-30 04:01,crypto,bitcoin-above-on-december-30-2026,"Will the price of Bitcoin be above $52,000 on December 30?",0.005,23719,37639,2026-12-30
+1798603313027,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-december-28-january-3-2027,"Will Bitcoin reach $60,000 December 28-January 3?",0.014,29192,35854,2027-01-04
+1798603313028,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-december-28-january-3-2027,"Will Bitcoin reach $50,000 December 28-January 3?",0.475,26273,33704,2027-01-04
+1798603313029,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-december-28-january-3-2027,"Will Bitcoin dip to $40,000 December 28-January 3?",0.0405,17051,38114,2027-01-04
+1798603313030,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-december-28-january-3-2027,"Will Bitcoin dip to $48,000 December 28-January 3?",1,15460,0,2027-01-04
+1798603313031,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-december-28-january-3-2027,"Will Bitcoin reach $58,000 December 28-January 3?",0.017,12736,35574,2027-01-04
+1798603313032,2026-12-30 04:01,crypto,what-price-will-bitcoin-hit-december-28-january-3-2027,"Will Bitcoin reach $54,000 December 28-January 3?",0.065,12085,41644,2027-01-04
+1798603313033,2026-12-30 04:01,crypto,what-price-will-hyperliquid-hit-before-2027,"Will Hyperliquid dip to $12 by December 31, 2026?",0.001,89234,26895,2027-01-01
+1798603313034,2026-12-30 04:01,crypto,what-price-will-hyperliquid-hit-before-2027,"Will Hyperliquid dip to $40 by December 31, 2026?",0.0015,14252,12258,2027-01-01
+1798603313035,2026-12-30 04:01,crypto,what-price-will-hyperliquid-hit-before-2027,"Will Hyperliquid reach $100 by December 31, 2026?",0.0015,9836,54159,2027-01-01
+1798603313036,2026-12-30 04:01,crypto,what-price-will-hyperliquid-hit-before-2027,"Will Hyperliquid dip to $20 by December 31, 2026?",0.0005,4696,91786,2027-01-01
+1798603313037,2026-12-30 04:01,crypto,what-price-will-hyperliquid-hit-before-2027,"Will Hyperliquid dip to $16 by December 31, 2026?",0.0005,3465,53546,2027-01-01
+1798603313038,2026-12-30 04:01,crypto,what-price-will-hyperliquid-hit-before-2027,"Will Hyperliquid dip to $30 by December 31, 2026?",0.0005,2941,46406,2027-01-01
+1798603313039,2026-12-30 04:01,crypto,what-price-will-ethereum-hit-in-december-2026,"Will Ethereum reach $1,700 in December?",0.0385,16870,39444,2027-01-01
+1798603313040,2026-12-30 04:01,crypto,what-price-will-ethereum-hit-in-december-2026,"Will Ethereum reach $1,800 in December?",0.0125,13654,38883,2027-01-01
+1798603313041,2026-12-30 04:01,crypto,what-price-will-ethereum-hit-in-december-2026,"Will Ethereum reach $1,600 in December?",0.335,11650,45882,2027-01-01
+1798603313042,2026-12-30 04:01,crypto,what-price-will-ethereum-hit-in-december-2026,"Will Ethereum dip to $1,200 in December?",0.0095,10119,46929,2027-01-01
+1798603313043,2026-12-30 04:01,crypto,what-price-will-ethereum-hit-in-december-2026,"Will Ethereum dip to $1,400 in December?",0.085,9324,35525,2027-01-01
+1798603313044,2026-12-30 04:01,crypto,what-price-will-ethereum-hit-in-december-2026,"Will Ethereum dip to $1,300 in December?",0.0225,7364,46300,2027-01-01
+1798603313045,2026-12-30 04:01,economy,fed-decision-in-january-20260729233815502,Will the Fed increase interest rates by 25 bps after the January 2027 meeting?,0.875,611392,1266297,2027-01-28
+1798603313046,2026-12-30 04:01,economy,fed-decision-in-january-20260729233815502,Will there be no change in Fed interest rates after the January 2027 meeting?,0.115,198384,1028956,2027-01-28
+1798603313047,2026-12-30 04:01,economy,fed-decision-in-january-20260729233815502,Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?,0.0065,89367,654695,2027-01-28
+1798603313048,2026-12-30 04:01,economy,fed-decision-in-january-20260729233815502,Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?,0.0035,67796,790579,2027-01-28
+1798603313049,2026-12-30 04:01,economy,fed-decision-in-january-20260729233815502,Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?,0.0045,59572,500740,2027-01-28
+1798603313050,2026-12-30 04:01,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",0.45,21209,13931,2027-12-31
+1798603313051,2026-12-30 04:01,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",0.39,12950,12655,2027-12-31
+1798603313052,2026-12-30 04:01,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be 0% on December 31, 2027?",0.0465,0,5783,2027-12-31
+1798603313053,2026-12-30 04:01,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be >0-20% on December 31, 2027?",0.0455,0,8028,2027-12-31
+1798603313054,2026-12-30 04:01,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be >50% on December 31, 2027?",0.0155,0,7007,2027-12-31
+1798603313055,2026-12-30 04:01,economy,section-232-rate-on-canadian-primary-aluminum,"Will the US Section 232 tariff rate on Canadian primary aluminum be Other on December 31, 2027?",0.0205,0,7687,2027-12-31
+1798603313056,2026-12-30 04:01,economy,fed-decision-in-june-2027,Will the Fed increase interest rates by 50+ bps after the June 2027 meeting?,0.0235,18460,135211,2027-06-09
+1798603313057,2026-12-30 04:01,economy,fed-decision-in-june-2027,Will there be no change in Fed interest rates after the June 2027 meeting?,0.615,3641,268282,2027-06-09
+1798603313058,2026-12-30 04:01,economy,fed-decision-in-june-2027,Will the Fed increase interest rates by 25 bps after the June 2027 meeting?,0.265,3549,209954,2027-06-09
+1798603313059,2026-12-30 04:01,economy,fed-decision-in-june-2027,Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?,0.05,3393,117626,2027-06-09
+1798603313060,2026-12-30 04:01,economy,fed-decision-in-june-2027,Will the Fed decrease interest rates by 50+ bps after the June 2027 meeting?,0.016,2502,109905,2027-06-09
+1798603313061,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2027,Will no Fed rate cuts happen in 2027?,0.445,28316,156360,2028-01-01
+1798603313062,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2027,Will 3 Fed rate cuts happen in 2027?,0.07,654,94050,2028-01-01
+1798603313063,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2027,Will 7 Fed rate cuts happen in 2027?,0.005,468,112643,2028-01-01
+1798603313064,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2027,Will 9 Fed rate cuts happen in 2027?,0.007,457,102108,2028-01-01
+1798603313065,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2027,Will 5 Fed rate cuts happen in 2027?,0.0235,296,108168,2028-01-01
+1798603313066,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2027,Will 1 Fed rate cut happen in 2027?,0.275,211,170907,2028-01-01
+1798603313067,2026-12-30 04:01,economy,fed-decision-in-march-2027,Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?,0.0335,8643,194087,2027-03-18
+1798603313068,2026-12-30 04:01,economy,fed-decision-in-march-2027,Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?,0.0105,4234,142719,2027-03-18
+1798603313069,2026-12-30 04:01,economy,fed-decision-in-march-2027,Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?,0.008,3067,164872,2027-03-18
+1798603313070,2026-12-30 04:01,economy,fed-decision-in-march-2027,Will the Fed increase interest rates by 25 bps after the March 2027 meeting?,0.625,2769,131672,2027-03-18
+1798603313071,2026-12-30 04:01,economy,fed-decision-in-march-2027,Will there be no change in Fed interest rates after the March 2027 meeting?,0.335,2542,166237,2027-03-18
+1798603313072,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2026,Will no Fed rate cuts happen in 2026?,0.9985,10212,142889,2027-01-01
+1798603313073,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2026,Will 10 Fed rate cuts happen in 2026?,0.0015,9049,87448,2027-01-01
+1798603313074,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2026,Will 11 Fed rate cuts happen in 2026?,0.0005,989,519895,2027-01-01
+1798603313075,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2026,Will 12 or more Fed rate cuts happen in 2026?,0.0005,897,85880,2027-01-01
+1798603313076,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2026,Will 1 Fed rate cut happen in 2026?,0.001,10,68362,2027-01-01
+1798603313077,2026-12-30 04:01,economy,how-many-fed-rate-cuts-in-2026,Will 2 Fed rate cuts happen in 2026?,0.0005,0,88290,2027-01-01
+1798603313078,2026-12-30 04:01,economy,fed-decision-in-april-2027,Will there be no change in Fed interest rates after the April 2027 meeting?,0.525,9266,117820,2027-04-28
+1798603313079,2026-12-30 04:01,economy,fed-decision-in-april-2027,Will the Fed decrease interest rates by 50+ bps after the April 2027 meeting?,0.026,6587,156097,2027-04-28
+1798603313080,2026-12-30 04:01,economy,fed-decision-in-april-2027,Will the Fed decrease interest rates by 25 bps after the April 2027 meeting?,0.065,2248,232872,2027-04-28
+1798603313081,2026-12-30 04:01,economy,fed-decision-in-april-2027,Will the Fed increase interest rates by 50+ bps after the April 2027 meeting?,0.023,1854,109489,2027-04-28
+1798603313082,2026-12-30 04:01,economy,fed-decision-in-april-2027,Will the Fed increase interest rates by 25 bps after the April 2027 meeting?,0.36,725,95631,2027-04-28
+1798603313083,2026-12-30 04:01,economy,largest-company-end-of-december-2026,Will Apple be the largest company in the world by market cap on December 31?,0.9965,12292,116738,2027-01-01
+1798603313084,2026-12-30 04:01,economy,largest-company-end-of-december-2026,Will NVIDIA be the largest company in the world by market cap on December 31?,0.0015,4508,165788,2027-01-01
+1798603313085,2026-12-30 04:01,economy,largest-company-end-of-december-2026,Will Alphabet be the largest company in the world by market cap on December 31?,0.001,41,112017,2027-01-01
+1798603313086,2026-12-30 04:01,economy,largest-company-end-of-december-2026,Will Microsoft be the largest company in the world by market cap on December 31?,0.001,0,126500,2027-01-01
+1798603313087,2026-12-30 04:01,economy,largest-company-end-of-december-2026,Will Tesla be the largest company in the world by market cap on December 31?,0.0005,0,174754,2027-01-01
+1798603313088,2026-12-30 04:01,economy,largest-company-end-of-december-2026,Will Saudi Aramco be the largest company in the world by market cap on December 31?,0.0005,0,275364,2027-01-01
